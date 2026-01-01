@@ -1,0 +1,1367 @@
+
+/Users/crush/Documents/研究生/实验/计算机系统/lab2/bombs/bomb0/bomb:	file format elf32-i386
+
+Disassembly of section .init:
+
+08048710 <_init>:
+ 8048710: 55                           	pushl	%ebp
+ 8048711: 89 e5                        	movl	%esp, %ebp
+ 8048713: 83 ec 08                     	subl	$0x8, %esp
+ 8048716: e8 39 02 00 00               	calll	0x8048954 <call_gmon_start>
+ 804871b: e8 90 02 00 00               	calll	0x80489b0 <frame_dummy>
+ 8048720: e8 9b 10 00 00               	calll	0x80497c0 <__do_global_ctors_aux>
+ 8048725: c9                           	leave
+ 8048726: c3                           	retl
+
+Disassembly of section .plt:
+
+08048728 <.plt>:
+ 8048728: ff 35 e4 a0 04 08            	pushl	0x804a0e4
+ 804872e: ff 25 e8 a0 04 08            	jmpl	*0x804a0e8
+ 8048734: 00 00                        	addb	%al, (%eax)
+ 8048736: 00 00                        	addb	%al, (%eax)
+
+08048738 <close@plt>:
+ 8048738: ff 25 ec a0 04 08            	jmpl	*0x804a0ec
+ 804873e: 68 00 00 00 00               	pushl	$0x0
+ 8048743: e9 e0 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048748 <fprintf@plt>:
+ 8048748: ff 25 f0 a0 04 08            	jmpl	*0x804a0f0
+ 804874e: 68 08 00 00 00               	pushl	$0x8
+ 8048753: e9 d0 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048758 <tmpfile@plt>:
+ 8048758: ff 25 f4 a0 04 08            	jmpl	*0x804a0f4
+ 804875e: 68 10 00 00 00               	pushl	$0x10
+ 8048763: e9 c0 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048768 <getenv@plt>:
+ 8048768: ff 25 f8 a0 04 08            	jmpl	*0x804a0f8
+ 804876e: 68 18 00 00 00               	pushl	$0x18
+ 8048773: e9 b0 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048778 <signal@plt>:
+ 8048778: ff 25 fc a0 04 08            	jmpl	*0x804a0fc
+ 804877e: 68 20 00 00 00               	pushl	$0x20
+ 8048783: e9 a0 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048788 <fflush@plt>:
+ 8048788: ff 25 00 a1 04 08            	jmpl	*0x804a100
+ 804878e: 68 28 00 00 00               	pushl	$0x28
+ 8048793: e9 90 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048798 <bcopy@plt>:
+ 8048798: ff 25 04 a1 04 08            	jmpl	*0x804a104
+ 804879e: 68 30 00 00 00               	pushl	$0x30
+ 80487a3: e9 80 ff ff ff               	jmp	0x8048728 <.plt>
+
+080487a8 <rewind@plt>:
+ 80487a8: ff 25 08 a1 04 08            	jmpl	*0x804a108
+ 80487ae: 68 38 00 00 00               	pushl	$0x38
+ 80487b3: e9 70 ff ff ff               	jmp	0x8048728 <.plt>
+
+080487b8 <system@plt>:
+ 80487b8: ff 25 0c a1 04 08            	jmpl	*0x804a10c
+ 80487be: 68 40 00 00 00               	pushl	$0x40
+ 80487c3: e9 60 ff ff ff               	jmp	0x8048728 <.plt>
+
+080487c8 <puts@plt>:
+ 80487c8: ff 25 10 a1 04 08            	jmpl	*0x804a110
+ 80487ce: 68 48 00 00 00               	pushl	$0x48
+ 80487d3: e9 50 ff ff ff               	jmp	0x8048728 <.plt>
+
+080487d8 <fgets@plt>:
+ 80487d8: ff 25 14 a1 04 08            	jmpl	*0x804a114
+ 80487de: 68 50 00 00 00               	pushl	$0x50
+ 80487e3: e9 40 ff ff ff               	jmp	0x8048728 <.plt>
+
+080487e8 <sleep@plt>:
+ 80487e8: ff 25 18 a1 04 08            	jmpl	*0x804a118
+ 80487ee: 68 58 00 00 00               	pushl	$0x58
+ 80487f3: e9 30 ff ff ff               	jmp	0x8048728 <.plt>
+
+080487f8 <fputc@plt>:
+ 80487f8: ff 25 1c a1 04 08            	jmpl	*0x804a11c
+ 80487fe: 68 60 00 00 00               	pushl	$0x60
+ 8048803: e9 20 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048808 <__libc_start_main@plt>:
+ 8048808: ff 25 20 a1 04 08            	jmpl	*0x804a120
+ 804880e: 68 68 00 00 00               	pushl	$0x68
+ 8048813: e9 10 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048818 <printf@plt>:
+ 8048818: ff 25 24 a1 04 08            	jmpl	*0x804a124
+ 804881e: 68 70 00 00 00               	pushl	$0x70
+ 8048823: e9 00 ff ff ff               	jmp	0x8048728 <.plt>
+
+08048828 <fclose@plt>:
+ 8048828: ff 25 28 a1 04 08            	jmpl	*0x804a128
+ 804882e: 68 78 00 00 00               	pushl	$0x78
+ 8048833: e9 f0 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048838 <gethostbyname@plt>:
+ 8048838: ff 25 2c a1 04 08            	jmpl	*0x804a12c
+ 804883e: 68 80 00 00 00               	pushl	$0x80
+ 8048843: e9 e0 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048848 <exit@plt>:
+ 8048848: ff 25 30 a1 04 08            	jmpl	*0x804a130
+ 804884e: 68 88 00 00 00               	pushl	$0x88
+ 8048853: e9 d0 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048858 <atoi@plt>:
+ 8048858: ff 25 34 a1 04 08            	jmpl	*0x804a134
+ 804885e: 68 90 00 00 00               	pushl	$0x90
+ 8048863: e9 c0 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048868 <sscanf@plt>:
+ 8048868: ff 25 38 a1 04 08            	jmpl	*0x804a138
+ 804886e: 68 98 00 00 00               	pushl	$0x98
+ 8048873: e9 b0 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048878 <htons@plt>:
+ 8048878: ff 25 3c a1 04 08            	jmpl	*0x804a13c
+ 804887e: 68 a0 00 00 00               	pushl	$0xa0
+ 8048883: e9 a0 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048888 <connect@plt>:
+ 8048888: ff 25 40 a1 04 08            	jmpl	*0x804a140
+ 804888e: 68 a8 00 00 00               	pushl	$0xa8
+ 8048893: e9 90 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048898 <fopen@plt>:
+ 8048898: ff 25 44 a1 04 08            	jmpl	*0x804a144
+ 804889e: 68 b0 00 00 00               	pushl	$0xb0
+ 80488a3: e9 80 fe ff ff               	jmp	0x8048728 <.plt>
+
+080488a8 <dup@plt>:
+ 80488a8: ff 25 48 a1 04 08            	jmpl	*0x804a148
+ 80488ae: 68 b8 00 00 00               	pushl	$0xb8
+ 80488b3: e9 70 fe ff ff               	jmp	0x8048728 <.plt>
+
+080488b8 <sprintf@plt>:
+ 80488b8: ff 25 4c a1 04 08            	jmpl	*0x804a14c
+ 80488be: 68 c0 00 00 00               	pushl	$0xc0
+ 80488c3: e9 60 fe ff ff               	jmp	0x8048728 <.plt>
+
+080488c8 <fwrite@plt>:
+ 80488c8: ff 25 50 a1 04 08            	jmpl	*0x804a150
+ 80488ce: 68 c8 00 00 00               	pushl	$0xc8
+ 80488d3: e9 50 fe ff ff               	jmp	0x8048728 <.plt>
+
+080488d8 <socket@plt>:
+ 80488d8: ff 25 54 a1 04 08            	jmpl	*0x804a154
+ 80488de: 68 d0 00 00 00               	pushl	$0xd0
+ 80488e3: e9 40 fe ff ff               	jmp	0x8048728 <.plt>
+
+080488e8 <__ctype_b_loc@plt>:
+ 80488e8: ff 25 58 a1 04 08            	jmpl	*0x804a158
+ 80488ee: 68 d8 00 00 00               	pushl	$0xd8
+ 80488f3: e9 30 fe ff ff               	jmp	0x8048728 <.plt>
+
+080488f8 <cuserid@plt>:
+ 80488f8: ff 25 5c a1 04 08            	jmpl	*0x804a15c
+ 80488fe: 68 e0 00 00 00               	pushl	$0xe0
+ 8048903: e9 20 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048908 <__gmon_start__@plt>:
+ 8048908: ff 25 60 a1 04 08            	jmpl	*0x804a160
+ 804890e: 68 e8 00 00 00               	pushl	$0xe8
+ 8048913: e9 10 fe ff ff               	jmp	0x8048728 <.plt>
+
+08048918 <strcpy@plt>:
+ 8048918: ff 25 64 a1 04 08            	jmpl	*0x804a164
+ 804891e: 68 f0 00 00 00               	pushl	$0xf0
+ 8048923: e9 00 fe ff ff               	jmp	0x8048728 <.plt>
+
+Disassembly of section .text:
+
+08048930 <_start>:
+ 8048930: 31 ed                        	xorl	%ebp, %ebp
+ 8048932: 5e                           	popl	%esi
+ 8048933: 89 e1                        	movl	%esp, %ecx
+ 8048935: 83 e4 f0                     	andl	$-0x10, %esp
+ 8048938: 50                           	pushl	%eax
+ 8048939: 54                           	pushl	%esp
+ 804893a: 52                           	pushl	%edx
+ 804893b: 68 10 97 04 08               	pushl	$0x8049710              # imm = 0x8049710
+ 8048940: 68 60 97 04 08               	pushl	$0x8049760              # imm = 0x8049760
+ 8048945: 51                           	pushl	%ecx
+ 8048946: 56                           	pushl	%esi
+ 8048947: 68 d4 89 04 08               	pushl	$0x80489d4              # imm = 0x80489D4
+ 804894c: e8 b7 fe ff ff               	calll	0x8048808 <__libc_start_main@plt>
+ 8048951: f4                           	hlt
+ 8048952: 90                           	nop
+ 8048953: 90                           	nop
+
+08048954 <call_gmon_start>:
+ 8048954: 55                           	pushl	%ebp
+ 8048955: 89 e5                        	movl	%esp, %ebp
+ 8048957: 53                           	pushl	%ebx
+ 8048958: 83 ec 04                     	subl	$0x4, %esp
+ 804895b: e8 00 00 00 00               	calll	0x8048960 <call_gmon_start+0xc>
+ 8048960: 5b                           	popl	%ebx
+ 8048961: 81 c3 80 17 00 00            	addl	$0x1780, %ebx           # imm = 0x1780
+ 8048967: 8b 93 fc ff ff ff            	movl	-0x4(%ebx), %edx
+ 804896d: 85 d2                        	testl	%edx, %edx
+ 804896f: 74 05                        	je	0x8048976 <call_gmon_start+0x22>
+ 8048971: e8 92 ff ff ff               	calll	0x8048908 <__gmon_start__@plt>
+ 8048976: 58                           	popl	%eax
+ 8048977: 5b                           	popl	%ebx
+ 8048978: c9                           	leave
+ 8048979: c3                           	retl
+ 804897a: 90                           	nop
+ 804897b: 90                           	nop
+ 804897c: 90                           	nop
+ 804897d: 90                           	nop
+ 804897e: 90                           	nop
+ 804897f: 90                           	nop
+
+08048980 <__do_global_dtors_aux>:
+ 8048980: 55                           	pushl	%ebp
+ 8048981: 89 e5                        	movl	%esp, %ebp
+ 8048983: 83 ec 08                     	subl	$0x8, %esp
+ 8048986: 80 3d 48 a8 04 08 00         	cmpb	$0x0, 0x804a848
+ 804898d: 74 0c                        	je	0x804899b <__do_global_dtors_aux+0x1b>
+ 804898f: eb 1c                        	jmp	0x80489ad <__do_global_dtors_aux+0x2d>
+ 8048991: 83 c0 04                     	addl	$0x4, %eax
+ 8048994: a3 88 a1 04 08               	movl	%eax, 0x804a188
+ 8048999: ff d2                        	calll	*%edx
+ 804899b: a1 88 a1 04 08               	movl	0x804a188, %eax
+ 80489a0: 8b 10                        	movl	(%eax), %edx
+ 80489a2: 85 d2                        	testl	%edx, %edx
+ 80489a4: 75 eb                        	jne	0x8048991 <__do_global_dtors_aux+0x11>
+ 80489a6: c6 05 48 a8 04 08 01         	movb	$0x1, 0x804a848
+ 80489ad: c9                           	leave
+ 80489ae: c3                           	retl
+ 80489af: 90                           	nop
+
+080489b0 <frame_dummy>:
+ 80489b0: 55                           	pushl	%ebp
+ 80489b1: 89 e5                        	movl	%esp, %ebp
+ 80489b3: 83 ec 08                     	subl	$0x8, %esp
+ 80489b6: a1 10 a0 04 08               	movl	0x804a010, %eax
+ 80489bb: 85 c0                        	testl	%eax, %eax
+ 80489bd: 74 12                        	je	0x80489d1 <frame_dummy+0x21>
+ 80489bf: b8 00 00 00 00               	movl	$0x0, %eax
+ 80489c4: 85 c0                        	testl	%eax, %eax
+ 80489c6: 74 09                        	je	0x80489d1 <frame_dummy+0x21>
+ 80489c8: c7 04 24 10 a0 04 08         	movl	$0x804a010, (%esp)      # imm = 0x804A010
+ 80489cf: ff d0                        	calll	*%eax
+ 80489d1: c9                           	leave
+ 80489d2: c3                           	retl
+ 80489d3: 90                           	nop
+
+080489d4 <main>:
+ 80489d4: 8d 4c 24 04                  	leal	0x4(%esp), %ecx
+ 80489d8: 83 e4 f0                     	andl	$-0x10, %esp
+ 80489db: ff 71 fc                     	pushl	-0x4(%ecx)
+ 80489de: 55                           	pushl	%ebp
+ 80489df: 89 e5                        	movl	%esp, %ebp
+ 80489e1: 51                           	pushl	%ecx
+ 80489e2: 83 ec 24                     	subl	$0x24, %esp
+ 80489e5: 89 4d e8                     	movl	%ecx, -0x18(%ebp)
+ 80489e8: 8b 45 e8                     	movl	-0x18(%ebp), %eax
+ 80489eb: 83 38 01                     	cmpl	$0x1, (%eax)
+ 80489ee: 75 0f                        	jne	0x80489ff <main+0x2b>
+ 80489f0: a1 44 a8 04 08               	movl	0x804a844, %eax
+ 80489f5: a3 50 a8 04 08               	movl	%eax, 0x804a850
+ 80489fa: e9 88 00 00 00               	jmp	0x8048a87 <main+0xb3>
+ 80489ff: 8b 55 e8                     	movl	-0x18(%ebp), %edx
+ 8048a02: 83 3a 02                     	cmpl	$0x2, (%edx)
+ 8048a05: 75 5c                        	jne	0x8048a63 <main+0x8f>
+ 8048a07: 8b 4d e8                     	movl	-0x18(%ebp), %ecx
+ 8048a0a: 8b 41 04                     	movl	0x4(%ecx), %eax
+ 8048a0d: 83 c0 04                     	addl	$0x4, %eax
+ 8048a10: 8b 00                        	movl	(%eax), %eax
+ 8048a12: c7 44 24 04 18 98 04 08      	movl	$0x8049818, 0x4(%esp)   # imm = 0x8049818
+ 8048a1a: 89 04 24                     	movl	%eax, (%esp)
+ 8048a1d: e8 76 fe ff ff               	calll	0x8048898 <fopen@plt>
+ 8048a22: a3 50 a8 04 08               	movl	%eax, 0x804a850
+ 8048a27: a1 50 a8 04 08               	movl	0x804a850, %eax
+ 8048a2c: 85 c0                        	testl	%eax, %eax
+ 8048a2e: 75 57                        	jne	0x8048a87 <main+0xb3>
+ 8048a30: 8b 55 e8                     	movl	-0x18(%ebp), %edx
+ 8048a33: 8b 42 04                     	movl	0x4(%edx), %eax
+ 8048a36: 83 c0 04                     	addl	$0x4, %eax
+ 8048a39: 8b 10                        	movl	(%eax), %edx
+ 8048a3b: 8b 4d e8                     	movl	-0x18(%ebp), %ecx
+ 8048a3e: 8b 41 04                     	movl	0x4(%ecx), %eax
+ 8048a41: 8b 00                        	movl	(%eax), %eax
+ 8048a43: 89 54 24 08                  	movl	%edx, 0x8(%esp)
+ 8048a47: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8048a4b: c7 04 24 1a 98 04 08         	movl	$0x804981a, (%esp)      # imm = 0x804981A
+ 8048a52: e8 c1 fd ff ff               	calll	0x8048818 <printf@plt>
+ 8048a57: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8048a5e: e8 e5 fd ff ff               	calll	0x8048848 <exit@plt>
+ 8048a63: 8b 55 e8                     	movl	-0x18(%ebp), %edx
+ 8048a66: 8b 42 04                     	movl	0x4(%edx), %eax
+ 8048a69: 8b 00                        	movl	(%eax), %eax
+ 8048a6b: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8048a6f: c7 04 24 37 98 04 08         	movl	$0x8049837, (%esp)      # imm = 0x8049837
+ 8048a76: e8 9d fd ff ff               	calll	0x8048818 <printf@plt>
+ 8048a7b: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8048a82: e8 c1 fd ff ff               	calll	0x8048848 <exit@plt>
+ 8048a87: e8 83 07 00 00               	calll	0x804920f <initialize_bomb>
+ 8048a8c: c7 04 24 54 98 04 08         	movl	$0x8049854, (%esp)      # imm = 0x8049854
+ 8048a93: e8 30 fd ff ff               	calll	0x80487c8 <puts@plt>
+ 8048a98: c7 04 24 90 98 04 08         	movl	$0x8049890, (%esp)      # imm = 0x8049890
+ 8048a9f: e8 24 fd ff ff               	calll	0x80487c8 <puts@plt>
+ 8048aa4: e8 25 08 00 00               	calll	0x80492ce <read_line>
+ 8048aa9: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048aac: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048aaf: 89 04 24                     	movl	%eax, (%esp)
+ 8048ab2: e8 c9 00 00 00               	calll	0x8048b80 <phase_1>
+ 8048ab7: e8 c8 0b 00 00               	calll	0x8049684 <phase_defused>
+ 8048abc: c7 04 24 bc 98 04 08         	movl	$0x80498bc, (%esp)      # imm = 0x80498BC
+ 8048ac3: e8 00 fd ff ff               	calll	0x80487c8 <puts@plt>
+ 8048ac8: e8 01 08 00 00               	calll	0x80492ce <read_line>
+ 8048acd: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048ad0: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048ad3: 89 04 24                     	movl	%eax, (%esp)
+ 8048ad6: e8 c9 00 00 00               	calll	0x8048ba4 <phase_2>
+ 8048adb: e8 a4 0b 00 00               	calll	0x8049684 <phase_defused>
+ 8048ae0: c7 04 24 e5 98 04 08         	movl	$0x80498e5, (%esp)      # imm = 0x80498E5
+ 8048ae7: e8 dc fc ff ff               	calll	0x80487c8 <puts@plt>
+ 8048aec: e8 dd 07 00 00               	calll	0x80492ce <read_line>
+ 8048af1: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048af4: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048af7: 89 04 24                     	movl	%eax, (%esp)
+ 8048afa: e8 07 01 00 00               	calll	0x8048c06 <phase_3>
+ 8048aff: e8 80 0b 00 00               	calll	0x8049684 <phase_defused>
+ 8048b04: c7 04 24 03 99 04 08         	movl	$0x8049903, (%esp)      # imm = 0x8049903
+ 8048b0b: e8 b8 fc ff ff               	calll	0x80487c8 <puts@plt>
+ 8048b10: e8 b9 07 00 00               	calll	0x80492ce <read_line>
+ 8048b15: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048b18: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048b1b: 89 04 24                     	movl	%eax, (%esp)
+ 8048b1e: e8 ce 01 00 00               	calll	0x8048cf1 <phase_4>
+ 8048b23: e8 5c 0b 00 00               	calll	0x8049684 <phase_defused>
+ 8048b28: c7 04 24 14 99 04 08         	movl	$0x8049914, (%esp)      # imm = 0x8049914
+ 8048b2f: e8 94 fc ff ff               	calll	0x80487c8 <puts@plt>
+ 8048b34: e8 95 07 00 00               	calll	0x80492ce <read_line>
+ 8048b39: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048b3c: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048b3f: 89 04 24                     	movl	%eax, (%esp)
+ 8048b42: e8 fd 01 00 00               	calll	0x8048d44 <phase_5>
+ 8048b47: e8 38 0b 00 00               	calll	0x8049684 <phase_defused>
+ 8048b4c: c7 04 24 38 99 04 08         	movl	$0x8049938, (%esp)      # imm = 0x8049938
+ 8048b53: e8 70 fc ff ff               	calll	0x80487c8 <puts@plt>
+ 8048b58: e8 71 07 00 00               	calll	0x80492ce <read_line>
+ 8048b5d: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048b60: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048b63: 89 04 24                     	movl	%eax, (%esp)
+ 8048b66: e8 dd 02 00 00               	calll	0x8048e48 <phase_6>
+ 8048b6b: e8 14 0b 00 00               	calll	0x8049684 <phase_defused>
+ 8048b70: b8 00 00 00 00               	movl	$0x0, %eax
+ 8048b75: 83 c4 24                     	addl	$0x24, %esp
+ 8048b78: 59                           	popl	%ecx
+ 8048b79: 5d                           	popl	%ebp
+ 8048b7a: 8d 61 fc                     	leal	-0x4(%ecx), %esp
+ 8048b7d: c3                           	retl
+ 8048b7e: 90                           	nop
+ 8048b7f: 90                           	nop
+
+08048b80 <phase_1>:
+ 8048b80: 55                           	pushl	%ebp
+ 8048b81: 89 e5                        	movl	%esp, %ebp
+ 8048b83: 83 ec 08                     	subl	$0x8, %esp
+ 8048b86: c7 44 24 04 58 99 04 08      	movl	$0x8049958, 0x4(%esp)   # imm = 0x8049958
+ 8048b8e: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048b91: 89 04 24                     	movl	%eax, (%esp)
+ 8048b94: e8 fa 04 00 00               	calll	0x8049093 <strings_not_equal>
+ 8048b99: 85 c0                        	testl	%eax, %eax
+ 8048b9b: 74 05                        	je	0x8048ba2 <phase_1+0x22>
+ 8048b9d: e8 b8 0a 00 00               	calll	0x804965a <explode_bomb>
+ 8048ba2: c9                           	leave
+ 8048ba3: c3                           	retl
+
+08048ba4 <phase_2>:
+ 8048ba4: 55                           	pushl	%ebp
+ 8048ba5: 89 e5                        	movl	%esp, %ebp
+ 8048ba7: 83 ec 28                     	subl	$0x28, %esp
+ 8048baa: c7 45 fc 00 00 00 00         	movl	$0x0, -0x4(%ebp)
+ 8048bb1: 8d 45 e0                     	leal	-0x20(%ebp), %eax
+ 8048bb4: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8048bb8: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048bbb: 89 04 24                     	movl	%eax, (%esp)
+ 8048bbe: e8 3d 04 00 00               	calll	0x8049000 <read_six_numbers>
+ 8048bc3: c7 45 f8 00 00 00 00         	movl	$0x0, -0x8(%ebp)
+ 8048bca: eb 27                        	jmp	0x8048bf3 <phase_2+0x4f>
+ 8048bcc: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048bcf: 8b 54 85 e0                  	movl	-0x20(%ebp,%eax,4), %edx
+ 8048bd3: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048bd6: 83 c0 03                     	addl	$0x3, %eax
+ 8048bd9: 8b 44 85 e0                  	movl	-0x20(%ebp,%eax,4), %eax
+ 8048bdd: 39 c2                        	cmpl	%eax, %edx
+ 8048bdf: 74 05                        	je	0x8048be6 <phase_2+0x42>
+ 8048be1: e8 74 0a 00 00               	calll	0x804965a <explode_bomb>
+ 8048be6: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048be9: 8b 44 85 e0                  	movl	-0x20(%ebp,%eax,4), %eax
+ 8048bed: 01 45 fc                     	addl	%eax, -0x4(%ebp)
+ 8048bf0: ff 45 f8                     	incl	-0x8(%ebp)
+ 8048bf3: 83 7d f8 02                  	cmpl	$0x2, -0x8(%ebp)
+ 8048bf7: 7e d3                        	jle	0x8048bcc <phase_2+0x28>
+ 8048bf9: 83 7d fc 00                  	cmpl	$0x0, -0x4(%ebp)
+ 8048bfd: 75 05                        	jne	0x8048c04 <phase_2+0x60>
+ 8048bff: e8 56 0a 00 00               	calll	0x804965a <explode_bomb>
+ 8048c04: c9                           	leave
+ 8048c05: c3                           	retl
+
+08048c06 <phase_3>:
+ 8048c06: 55                           	pushl	%ebp
+ 8048c07: 89 e5                        	movl	%esp, %ebp
+ 8048c09: 83 ec 28                     	subl	$0x28, %esp
+ 8048c0c: c7 45 f8 00 00 00 00         	movl	$0x0, -0x8(%ebp)
+ 8048c13: c7 45 fc 00 00 00 00         	movl	$0x0, -0x4(%ebp)
+ 8048c1a: 8d 45 f0                     	leal	-0x10(%ebp), %eax
+ 8048c1d: 89 44 24 0c                  	movl	%eax, 0xc(%esp)
+ 8048c21: 8d 45 f4                     	leal	-0xc(%ebp), %eax
+ 8048c24: 89 44 24 08                  	movl	%eax, 0x8(%esp)
+ 8048c28: c7 44 24 04 8b 99 04 08      	movl	$0x804998b, 0x4(%esp)   # imm = 0x804998B
+ 8048c30: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048c33: 89 04 24                     	movl	%eax, (%esp)
+ 8048c36: e8 2d fc ff ff               	calll	0x8048868 <sscanf@plt>
+ 8048c3b: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048c3e: 83 7d fc 01                  	cmpl	$0x1, -0x4(%ebp)
+ 8048c42: 7f 05                        	jg	0x8048c49 <phase_3+0x43>
+ 8048c44: e8 11 0a 00 00               	calll	0x804965a <explode_bomb>
+ 8048c49: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048c4c: 89 45 ec                     	movl	%eax, -0x14(%ebp)
+ 8048c4f: 83 7d ec 07                  	cmpl	$0x7, -0x14(%ebp)
+ 8048c53: 77 54                        	ja	0x8048ca9 <phase_3+0xa3>
+ 8048c55: 8b 55 ec                     	movl	-0x14(%ebp), %edx
+ 8048c58: 8b 04 95 94 99 04 08         	movl	0x8049994(,%edx,4), %eax
+ 8048c5f: ff e0                        	jmpl	*%eax
+ 8048c61: c7 45 f8 b0 00 00 00         	movl	$0xb0, -0x8(%ebp)
+ 8048c68: eb 44                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048c6a: c7 45 f8 a7 03 00 00         	movl	$0x3a7, -0x8(%ebp)      # imm = 0x3A7
+ 8048c71: eb 3b                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048c73: c7 45 f8 9a 00 00 00         	movl	$0x9a, -0x8(%ebp)
+ 8048c7a: eb 32                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048c7c: c7 45 f8 c2 03 00 00         	movl	$0x3c2, -0x8(%ebp)      # imm = 0x3C2
+ 8048c83: eb 29                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048c85: c7 45 f8 63 03 00 00         	movl	$0x363, -0x8(%ebp)      # imm = 0x363
+ 8048c8c: eb 20                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048c8e: c7 45 f8 ba 03 00 00         	movl	$0x3ba, -0x8(%ebp)      # imm = 0x3BA
+ 8048c95: eb 17                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048c97: c7 45 f8 2a 03 00 00         	movl	$0x32a, -0x8(%ebp)      # imm = 0x32A
+ 8048c9e: eb 0e                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048ca0: c7 45 f8 31 01 00 00         	movl	$0x131, -0x8(%ebp)      # imm = 0x131
+ 8048ca7: eb 05                        	jmp	0x8048cae <phase_3+0xa8>
+ 8048ca9: e8 ac 09 00 00               	calll	0x804965a <explode_bomb>
+ 8048cae: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 8048cb1: 39 45 f8                     	cmpl	%eax, -0x8(%ebp)
+ 8048cb4: 74 05                        	je	0x8048cbb <phase_3+0xb5>
+ 8048cb6: e8 9f 09 00 00               	calll	0x804965a <explode_bomb>
+ 8048cbb: c9                           	leave
+ 8048cbc: c3                           	retl
+
+08048cbd <func4>:
+ 8048cbd: 55                           	pushl	%ebp
+ 8048cbe: 89 e5                        	movl	%esp, %ebp
+ 8048cc0: 83 ec 08                     	subl	$0x8, %esp
+ 8048cc3: 83 7d 08 00                  	cmpl	$0x0, 0x8(%ebp)
+ 8048cc7: 7f 09                        	jg	0x8048cd2 <func4+0x15>
+ 8048cc9: c7 45 fc 01 00 00 00         	movl	$0x1, -0x4(%ebp)
+ 8048cd0: eb 1a                        	jmp	0x8048cec <func4+0x2f>
+ 8048cd2: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048cd5: 48                           	decl	%eax
+ 8048cd6: 89 04 24                     	movl	%eax, (%esp)
+ 8048cd9: e8 df ff ff ff               	calll	0x8048cbd <func4>
+ 8048cde: 89 c2                        	movl	%eax, %edx
+ 8048ce0: 89 d0                        	movl	%edx, %eax
+ 8048ce2: c1 e0 03                     	shll	$0x3, %eax
+ 8048ce5: 89 c1                        	movl	%eax, %ecx
+ 8048ce7: 29 d1                        	subl	%edx, %ecx
+ 8048ce9: 89 4d fc                     	movl	%ecx, -0x4(%ebp)
+ 8048cec: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048cef: c9                           	leave
+ 8048cf0: c3                           	retl
+
+08048cf1 <phase_4>:
+ 8048cf1: 55                           	pushl	%ebp
+ 8048cf2: 89 e5                        	movl	%esp, %ebp
+ 8048cf4: 83 ec 28                     	subl	$0x28, %esp
+ 8048cf7: 8d 45 f4                     	leal	-0xc(%ebp), %eax
+ 8048cfa: 89 44 24 08                  	movl	%eax, 0x8(%esp)
+ 8048cfe: c7 44 24 04 b4 99 04 08      	movl	$0x80499b4, 0x4(%esp)   # imm = 0x80499B4
+ 8048d06: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048d09: 89 04 24                     	movl	%eax, (%esp)
+ 8048d0c: e8 57 fb ff ff               	calll	0x8048868 <sscanf@plt>
+ 8048d11: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048d14: 83 7d fc 01                  	cmpl	$0x1, -0x4(%ebp)
+ 8048d18: 75 07                        	jne	0x8048d21 <phase_4+0x30>
+ 8048d1a: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048d1d: 85 c0                        	testl	%eax, %eax
+ 8048d1f: 7f 05                        	jg	0x8048d26 <phase_4+0x35>
+ 8048d21: e8 34 09 00 00               	calll	0x804965a <explode_bomb>
+ 8048d26: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048d29: 89 04 24                     	movl	%eax, (%esp)
+ 8048d2c: e8 8c ff ff ff               	calll	0x8048cbd <func4>
+ 8048d31: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048d34: 81 7d f8 a7 41 00 00         	cmpl	$0x41a7, -0x8(%ebp)     # imm = 0x41A7
+ 8048d3b: 74 05                        	je	0x8048d42 <phase_4+0x51>
+ 8048d3d: e8 18 09 00 00               	calll	0x804965a <explode_bomb>
+ 8048d42: c9                           	leave
+ 8048d43: c3                           	retl
+
+08048d44 <phase_5>:
+ 8048d44: 55                           	pushl	%ebp
+ 8048d45: 89 e5                        	movl	%esp, %ebp
+ 8048d47: 83 ec 18                     	subl	$0x18, %esp
+ 8048d4a: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048d4d: 89 04 24                     	movl	%eax, (%esp)
+ 8048d50: e8 14 03 00 00               	calll	0x8049069 <string_length>
+ 8048d55: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048d58: 83 7d fc 06                  	cmpl	$0x6, -0x4(%ebp)
+ 8048d5c: 74 05                        	je	0x8048d63 <phase_5+0x1f>
+ 8048d5e: e8 f7 08 00 00               	calll	0x804965a <explode_bomb>
+ 8048d63: c7 45 f8 00 00 00 00         	movl	$0x0, -0x8(%ebp)
+ 8048d6a: eb 20                        	jmp	0x8048d8c <phase_5+0x48>
+ 8048d6c: 8b 55 f8                     	movl	-0x8(%ebp), %edx
+ 8048d6f: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048d72: 03 45 08                     	addl	0x8(%ebp), %eax
+ 8048d75: 0f b6 00                     	movzbl	(%eax), %eax
+ 8048d78: 0f be c0                     	movsbl	%al, %eax
+ 8048d7b: 83 e0 0f                     	andl	$0xf, %eax
+ 8048d7e: 0f b6 80 c0 a5 04 08         	movzbl	0x804a5c0(%eax), %eax
+ 8048d85: 88 44 15 f1                  	movb	%al, -0xf(%ebp,%edx)
+ 8048d89: ff 45 f8                     	incl	-0x8(%ebp)
+ 8048d8c: 83 7d f8 05                  	cmpl	$0x5, -0x8(%ebp)
+ 8048d90: 7e da                        	jle	0x8048d6c <phase_5+0x28>
+ 8048d92: c6 45 f7 00                  	movb	$0x0, -0x9(%ebp)
+ 8048d96: c7 44 24 04 b7 99 04 08      	movl	$0x80499b7, 0x4(%esp)   # imm = 0x80499B7
+ 8048d9e: 8d 45 f1                     	leal	-0xf(%ebp), %eax
+ 8048da1: 89 04 24                     	movl	%eax, (%esp)
+ 8048da4: e8 ea 02 00 00               	calll	0x8049093 <strings_not_equal>
+ 8048da9: 85 c0                        	testl	%eax, %eax
+ 8048dab: 74 05                        	je	0x8048db2 <phase_5+0x6e>
+ 8048dad: e8 a8 08 00 00               	calll	0x804965a <explode_bomb>
+ 8048db2: c9                           	leave
+ 8048db3: c3                           	retl
+
+08048db4 <fun6>:
+ 8048db4: 55                           	pushl	%ebp
+ 8048db5: 89 e5                        	movl	%esp, %ebp
+ 8048db7: 83 ec 10                     	subl	$0x10, %esp
+ 8048dba: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048dbd: 89 45 f0                     	movl	%eax, -0x10(%ebp)
+ 8048dc0: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048dc3: 89 45 f0                     	movl	%eax, -0x10(%ebp)
+ 8048dc6: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048dc9: 8b 40 08                     	movl	0x8(%eax), %eax
+ 8048dcc: 89 45 f4                     	movl	%eax, -0xc(%ebp)
+ 8048dcf: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 8048dd2: c7 40 08 00 00 00 00         	movl	$0x0, 0x8(%eax)
+ 8048dd9: eb 62                        	jmp	0x8048e3d <fun6+0x89>
+ 8048ddb: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 8048dde: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048de1: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 8048de4: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048de7: eb 0f                        	jmp	0x8048df8 <fun6+0x44>
+ 8048de9: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048dec: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048def: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048df2: 8b 40 08                     	movl	0x8(%eax), %eax
+ 8048df5: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048df8: 83 7d fc 00                  	cmpl	$0x0, -0x4(%ebp)
+ 8048dfc: 74 0e                        	je	0x8048e0c <fun6+0x58>
+ 8048dfe: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048e01: 8b 10                        	movl	(%eax), %edx
+ 8048e03: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048e06: 8b 00                        	movl	(%eax), %eax
+ 8048e08: 39 c2                        	cmpl	%eax, %edx
+ 8048e0a: 7f dd                        	jg	0x8048de9 <fun6+0x35>
+ 8048e0c: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048e0f: 3b 45 fc                     	cmpl	-0x4(%ebp), %eax
+ 8048e12: 74 0b                        	je	0x8048e1f <fun6+0x6b>
+ 8048e14: 8b 55 f8                     	movl	-0x8(%ebp), %edx
+ 8048e17: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048e1a: 89 42 08                     	movl	%eax, 0x8(%edx)
+ 8048e1d: eb 06                        	jmp	0x8048e25 <fun6+0x71>
+ 8048e1f: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048e22: 89 45 f0                     	movl	%eax, -0x10(%ebp)
+ 8048e25: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048e28: 8b 40 08                     	movl	0x8(%eax), %eax
+ 8048e2b: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048e2e: 8b 55 f4                     	movl	-0xc(%ebp), %edx
+ 8048e31: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048e34: 89 42 08                     	movl	%eax, 0x8(%edx)
+ 8048e37: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048e3a: 89 45 f4                     	movl	%eax, -0xc(%ebp)
+ 8048e3d: 83 7d f4 00                  	cmpl	$0x0, -0xc(%ebp)
+ 8048e41: 75 98                        	jne	0x8048ddb <fun6+0x27>
+ 8048e43: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 8048e46: c9                           	leave
+ 8048e47: c3                           	retl
+
+08048e48 <phase_6>:
+ 8048e48: 55                           	pushl	%ebp
+ 8048e49: 89 e5                        	movl	%esp, %ebp
+ 8048e4b: 83 ec 18                     	subl	$0x18, %esp
+ 8048e4e: c7 45 f8 3c a6 04 08         	movl	$0x804a63c, -0x8(%ebp)  # imm = 0x804A63C
+ 8048e55: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048e58: 89 04 24                     	movl	%eax, (%esp)
+ 8048e5b: e8 f8 f9 ff ff               	calll	0x8048858 <atoi@plt>
+ 8048e60: 89 c2                        	movl	%eax, %edx
+ 8048e62: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048e65: 89 10                        	movl	%edx, (%eax)
+ 8048e67: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048e6a: 89 04 24                     	movl	%eax, (%esp)
+ 8048e6d: e8 42 ff ff ff               	calll	0x8048db4 <fun6>
+ 8048e72: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048e75: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048e78: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048e7b: c7 45 f4 01 00 00 00         	movl	$0x1, -0xc(%ebp)
+ 8048e82: eb 0c                        	jmp	0x8048e90 <phase_6+0x48>
+ 8048e84: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048e87: 8b 40 08                     	movl	0x8(%eax), %eax
+ 8048e8a: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048e8d: ff 45 f4                     	incl	-0xc(%ebp)
+ 8048e90: 83 7d f4 06                  	cmpl	$0x6, -0xc(%ebp)
+ 8048e94: 7e ee                        	jle	0x8048e84 <phase_6+0x3c>
+ 8048e96: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048e99: 8b 10                        	movl	(%eax), %edx
+ 8048e9b: a1 3c a6 04 08               	movl	0x804a63c, %eax
+ 8048ea0: 39 c2                        	cmpl	%eax, %edx
+ 8048ea2: 74 05                        	je	0x8048ea9 <phase_6+0x61>
+ 8048ea4: e8 b1 07 00 00               	calll	0x804965a <explode_bomb>
+ 8048ea9: c9                           	leave
+ 8048eaa: c3                           	retl
+
+08048eab <fun7>:
+ 8048eab: 55                           	pushl	%ebp
+ 8048eac: 89 e5                        	movl	%esp, %ebp
+ 8048eae: 83 ec 0c                     	subl	$0xc, %esp
+ 8048eb1: 83 7d 08 00                  	cmpl	$0x0, 0x8(%ebp)
+ 8048eb5: 75 09                        	jne	0x8048ec0 <fun7+0x15>
+ 8048eb7: c7 45 fc ff ff ff ff         	movl	$0xffffffff, -0x4(%ebp) # imm = 0xFFFFFFFF
+ 8048ebe: eb 54                        	jmp	0x8048f14 <fun7+0x69>
+ 8048ec0: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048ec3: 8b 00                        	movl	(%eax), %eax
+ 8048ec5: 3b 45 0c                     	cmpl	0xc(%ebp), %eax
+ 8048ec8: 7e 1c                        	jle	0x8048ee6 <fun7+0x3b>
+ 8048eca: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048ecd: 8b 50 04                     	movl	0x4(%eax), %edx
+ 8048ed0: 8b 45 0c                     	movl	0xc(%ebp), %eax
+ 8048ed3: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8048ed7: 89 14 24                     	movl	%edx, (%esp)
+ 8048eda: e8 cc ff ff ff               	calll	0x8048eab <fun7>
+ 8048edf: 01 c0                        	addl	%eax, %eax
+ 8048ee1: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048ee4: eb 2e                        	jmp	0x8048f14 <fun7+0x69>
+ 8048ee6: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048ee9: 8b 00                        	movl	(%eax), %eax
+ 8048eeb: 3b 45 0c                     	cmpl	0xc(%ebp), %eax
+ 8048eee: 75 09                        	jne	0x8048ef9 <fun7+0x4e>
+ 8048ef0: c7 45 fc 00 00 00 00         	movl	$0x0, -0x4(%ebp)
+ 8048ef7: eb 1b                        	jmp	0x8048f14 <fun7+0x69>
+ 8048ef9: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048efc: 8b 50 08                     	movl	0x8(%eax), %edx
+ 8048eff: 8b 45 0c                     	movl	0xc(%ebp), %eax
+ 8048f02: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8048f06: 89 14 24                     	movl	%edx, (%esp)
+ 8048f09: e8 9d ff ff ff               	calll	0x8048eab <fun7>
+ 8048f0e: 01 c0                        	addl	%eax, %eax
+ 8048f10: 40                           	incl	%eax
+ 8048f11: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048f14: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8048f17: c9                           	leave
+ 8048f18: c3                           	retl
+
+08048f19 <secret_phase>:
+ 8048f19: 55                           	pushl	%ebp
+ 8048f1a: 89 e5                        	movl	%esp, %ebp
+ 8048f1c: 83 ec 18                     	subl	$0x18, %esp
+ 8048f1f: e8 aa 03 00 00               	calll	0x80492ce <read_line>
+ 8048f24: 89 45 f4                     	movl	%eax, -0xc(%ebp)
+ 8048f27: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 8048f2a: 89 04 24                     	movl	%eax, (%esp)
+ 8048f2d: e8 26 f9 ff ff               	calll	0x8048858 <atoi@plt>
+ 8048f32: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8048f35: 83 7d f8 00                  	cmpl	$0x0, -0x8(%ebp)
+ 8048f39: 7e 09                        	jle	0x8048f44 <secret_phase+0x2b>
+ 8048f3b: 81 7d f8 e9 03 00 00         	cmpl	$0x3e9, -0x8(%ebp)      # imm = 0x3E9
+ 8048f42: 7e 05                        	jle	0x8048f49 <secret_phase+0x30>
+ 8048f44: e8 11 07 00 00               	calll	0x804965a <explode_bomb>
+ 8048f49: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8048f4c: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8048f50: c7 04 24 f0 a6 04 08         	movl	$0x804a6f0, (%esp)      # imm = 0x804A6F0
+ 8048f57: e8 4f ff ff ff               	calll	0x8048eab <fun7>
+ 8048f5c: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8048f5f: 83 7d fc 02                  	cmpl	$0x2, -0x4(%ebp)
+ 8048f63: 74 05                        	je	0x8048f6a <secret_phase+0x51>
+ 8048f65: e8 f0 06 00 00               	calll	0x804965a <explode_bomb>
+ 8048f6a: c7 04 24 c0 99 04 08         	movl	$0x80499c0, (%esp)      # imm = 0x80499C0
+ 8048f71: e8 52 f8 ff ff               	calll	0x80487c8 <puts@plt>
+ 8048f76: e8 09 07 00 00               	calll	0x8049684 <phase_defused>
+ 8048f7b: c9                           	leave
+ 8048f7c: c3                           	retl
+ 8048f7d: 90                           	nop
+ 8048f7e: 90                           	nop
+ 8048f7f: 90                           	nop
+
+08048f80 <sig_handler>:
+ 8048f80: 55                           	pushl	%ebp
+ 8048f81: 89 e5                        	movl	%esp, %ebp
+ 8048f83: 83 ec 08                     	subl	$0x8, %esp
+ 8048f86: c7 04 24 38 9c 04 08         	movl	$0x8049c38, (%esp)      # imm = 0x8049C38
+ 8048f8d: e8 36 f8 ff ff               	calll	0x80487c8 <puts@plt>
+ 8048f92: c7 04 24 03 00 00 00         	movl	$0x3, (%esp)
+ 8048f99: e8 4a f8 ff ff               	calll	0x80487e8 <sleep@plt>
+ 8048f9e: c7 04 24 70 9c 04 08         	movl	$0x8049c70, (%esp)      # imm = 0x8049C70
+ 8048fa5: e8 6e f8 ff ff               	calll	0x8048818 <printf@plt>
+ 8048faa: a1 40 a8 04 08               	movl	0x804a840, %eax
+ 8048faf: 89 04 24                     	movl	%eax, (%esp)
+ 8048fb2: e8 d1 f7 ff ff               	calll	0x8048788 <fflush@plt>
+ 8048fb7: c7 04 24 01 00 00 00         	movl	$0x1, (%esp)
+ 8048fbe: e8 25 f8 ff ff               	calll	0x80487e8 <sleep@plt>
+ 8048fc3: c7 04 24 78 9c 04 08         	movl	$0x8049c78, (%esp)      # imm = 0x8049C78
+ 8048fca: e8 f9 f7 ff ff               	calll	0x80487c8 <puts@plt>
+ 8048fcf: c7 04 24 10 00 00 00         	movl	$0x10, (%esp)
+ 8048fd6: e8 6d f8 ff ff               	calll	0x8048848 <exit@plt>
+
+08048fdb <invalid_phase>:
+ 8048fdb: 55                           	pushl	%ebp
+ 8048fdc: 89 e5                        	movl	%esp, %ebp
+ 8048fde: 83 ec 08                     	subl	$0x8, %esp
+ 8048fe1: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8048fe4: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8048fe8: c7 04 24 80 9c 04 08         	movl	$0x8049c80, (%esp)      # imm = 0x8049C80
+ 8048fef: e8 24 f8 ff ff               	calll	0x8048818 <printf@plt>
+ 8048ff4: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8048ffb: e8 48 f8 ff ff               	calll	0x8048848 <exit@plt>
+
+08049000 <read_six_numbers>:
+ 8049000: 55                           	pushl	%ebp
+ 8049001: 89 e5                        	movl	%esp, %ebp
+ 8049003: 56                           	pushl	%esi
+ 8049004: 53                           	pushl	%ebx
+ 8049005: 83 ec 30                     	subl	$0x30, %esp
+ 8049008: 8b 45 0c                     	movl	0xc(%ebp), %eax
+ 804900b: 83 c0 14                     	addl	$0x14, %eax
+ 804900e: 8b 55 0c                     	movl	0xc(%ebp), %edx
+ 8049011: 83 c2 10                     	addl	$0x10, %edx
+ 8049014: 8b 4d 0c                     	movl	0xc(%ebp), %ecx
+ 8049017: 83 c1 0c                     	addl	$0xc, %ecx
+ 804901a: 8b 5d 0c                     	movl	0xc(%ebp), %ebx
+ 804901d: 83 c3 08                     	addl	$0x8, %ebx
+ 8049020: 8b 75 0c                     	movl	0xc(%ebp), %esi
+ 8049023: 83 c6 04                     	addl	$0x4, %esi
+ 8049026: 89 44 24 1c                  	movl	%eax, 0x1c(%esp)
+ 804902a: 89 54 24 18                  	movl	%edx, 0x18(%esp)
+ 804902e: 89 4c 24 14                  	movl	%ecx, 0x14(%esp)
+ 8049032: 89 5c 24 10                  	movl	%ebx, 0x10(%esp)
+ 8049036: 89 74 24 0c                  	movl	%esi, 0xc(%esp)
+ 804903a: 8b 45 0c                     	movl	0xc(%ebp), %eax
+ 804903d: 89 44 24 08                  	movl	%eax, 0x8(%esp)
+ 8049041: c7 44 24 04 91 9c 04 08      	movl	$0x8049c91, 0x4(%esp)   # imm = 0x8049C91
+ 8049049: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 804904c: 89 04 24                     	movl	%eax, (%esp)
+ 804904f: e8 14 f8 ff ff               	calll	0x8048868 <sscanf@plt>
+ 8049054: 89 45 f4                     	movl	%eax, -0xc(%ebp)
+ 8049057: 83 7d f4 05                  	cmpl	$0x5, -0xc(%ebp)
+ 804905b: 7f 05                        	jg	0x8049062 <read_six_numbers+0x62>
+ 804905d: e8 f8 05 00 00               	calll	0x804965a <explode_bomb>
+ 8049062: 83 c4 30                     	addl	$0x30, %esp
+ 8049065: 5b                           	popl	%ebx
+ 8049066: 5e                           	popl	%esi
+ 8049067: 5d                           	popl	%ebp
+ 8049068: c3                           	retl
+
+08049069 <string_length>:
+ 8049069: 55                           	pushl	%ebp
+ 804906a: 89 e5                        	movl	%esp, %ebp
+ 804906c: 83 ec 10                     	subl	$0x10, %esp
+ 804906f: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8049072: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8049075: c7 45 f8 00 00 00 00         	movl	$0x0, -0x8(%ebp)
+ 804907c: eb 06                        	jmp	0x8049084 <string_length+0x1b>
+ 804907e: ff 45 fc                     	incl	-0x4(%ebp)
+ 8049081: ff 45 f8                     	incl	-0x8(%ebp)
+ 8049084: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8049087: 0f b6 00                     	movzbl	(%eax), %eax
+ 804908a: 84 c0                        	testb	%al, %al
+ 804908c: 75 f0                        	jne	0x804907e <string_length+0x15>
+ 804908e: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 8049091: c9                           	leave
+ 8049092: c3                           	retl
+
+08049093 <strings_not_equal>:
+ 8049093: 55                           	pushl	%ebp
+ 8049094: 89 e5                        	movl	%esp, %ebp
+ 8049096: 53                           	pushl	%ebx
+ 8049097: 83 ec 18                     	subl	$0x18, %esp
+ 804909a: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 804909d: 89 04 24                     	movl	%eax, (%esp)
+ 80490a0: e8 c4 ff ff ff               	calll	0x8049069 <string_length>
+ 80490a5: 89 c3                        	movl	%eax, %ebx
+ 80490a7: 8b 45 0c                     	movl	0xc(%ebp), %eax
+ 80490aa: 89 04 24                     	movl	%eax, (%esp)
+ 80490ad: e8 b7 ff ff ff               	calll	0x8049069 <string_length>
+ 80490b2: 39 c3                        	cmpl	%eax, %ebx
+ 80490b4: 74 09                        	je	0x80490bf <strings_not_equal+0x2c>
+ 80490b6: c7 45 e8 01 00 00 00         	movl	$0x1, -0x18(%ebp)
+ 80490bd: eb 3e                        	jmp	0x80490fd <strings_not_equal+0x6a>
+ 80490bf: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 80490c2: 89 45 f4                     	movl	%eax, -0xc(%ebp)
+ 80490c5: 8b 45 0c                     	movl	0xc(%ebp), %eax
+ 80490c8: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 80490cb: eb 1f                        	jmp	0x80490ec <strings_not_equal+0x59>
+ 80490cd: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 80490d0: 0f b6 10                     	movzbl	(%eax), %edx
+ 80490d3: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 80490d6: 0f b6 00                     	movzbl	(%eax), %eax
+ 80490d9: 38 c2                        	cmpb	%al, %dl
+ 80490db: 74 09                        	je	0x80490e6 <strings_not_equal+0x53>
+ 80490dd: c7 45 e8 01 00 00 00         	movl	$0x1, -0x18(%ebp)
+ 80490e4: eb 17                        	jmp	0x80490fd <strings_not_equal+0x6a>
+ 80490e6: ff 45 f4                     	incl	-0xc(%ebp)
+ 80490e9: ff 45 f8                     	incl	-0x8(%ebp)
+ 80490ec: 8b 45 f4                     	movl	-0xc(%ebp), %eax
+ 80490ef: 0f b6 00                     	movzbl	(%eax), %eax
+ 80490f2: 84 c0                        	testb	%al, %al
+ 80490f4: 75 d7                        	jne	0x80490cd <strings_not_equal+0x3a>
+ 80490f6: c7 45 e8 00 00 00 00         	movl	$0x0, -0x18(%ebp)
+ 80490fd: 8b 45 e8                     	movl	-0x18(%ebp), %eax
+ 8049100: 83 c4 18                     	addl	$0x18, %esp
+ 8049103: 5b                           	popl	%ebx
+ 8049104: 5d                           	popl	%ebp
+ 8049105: c3                           	retl
+
+08049106 <open_clientfd>:
+ 8049106: 55                           	pushl	%ebp
+ 8049107: 89 e5                        	movl	%esp, %ebp
+ 8049109: 83 ec 38                     	subl	$0x38, %esp
+ 804910c: c7 44 24 08 00 00 00 00      	movl	$0x0, 0x8(%esp)
+ 8049114: c7 44 24 04 01 00 00 00      	movl	$0x1, 0x4(%esp)
+ 804911c: c7 04 24 02 00 00 00         	movl	$0x2, (%esp)
+ 8049123: e8 b0 f7 ff ff               	calll	0x80488d8 <socket@plt>
+ 8049128: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 804912b: 83 7d f8 00                  	cmpl	$0x0, -0x8(%ebp)
+ 804912f: 79 18                        	jns	0x8049149 <open_clientfd+0x43>
+ 8049131: c7 04 24 a3 9c 04 08         	movl	$0x8049ca3, (%esp)      # imm = 0x8049CA3
+ 8049138: e8 8b f6 ff ff               	calll	0x80487c8 <puts@plt>
+ 804913d: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049144: e8 ff f6 ff ff               	calll	0x8048848 <exit@plt>
+ 8049149: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 804914c: 89 04 24                     	movl	%eax, (%esp)
+ 804914f: e8 e4 f6 ff ff               	calll	0x8048838 <gethostbyname@plt>
+ 8049154: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 8049157: 83 7d fc 00                  	cmpl	$0x0, -0x4(%ebp)
+ 804915b: 75 18                        	jne	0x8049175 <open_clientfd+0x6f>
+ 804915d: c7 04 24 b1 9c 04 08         	movl	$0x8049cb1, (%esp)      # imm = 0x8049CB1
+ 8049164: e8 5f f6 ff ff               	calll	0x80487c8 <puts@plt>
+ 8049169: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049170: e8 d3 f6 ff ff               	calll	0x8048848 <exit@plt>
+ 8049175: 8d 45 e8                     	leal	-0x18(%ebp), %eax
+ 8049178: c7 00 00 00 00 00            	movl	$0x0, (%eax)
+ 804917e: c7 40 04 00 00 00 00         	movl	$0x0, 0x4(%eax)
+ 8049185: c7 40 08 00 00 00 00         	movl	$0x0, 0x8(%eax)
+ 804918c: c7 40 0c 00 00 00 00         	movl	$0x0, 0xc(%eax)
+ 8049193: 66 c7 45 e8 02 00            	movw	$0x2, -0x18(%ebp)
+ 8049199: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 804919c: 8b 40 0c                     	movl	0xc(%eax), %eax
+ 804919f: 89 c1                        	movl	%eax, %ecx
+ 80491a1: 8d 45 e8                     	leal	-0x18(%ebp), %eax
+ 80491a4: 8d 50 04                     	leal	0x4(%eax), %edx
+ 80491a7: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 80491aa: 8b 40 10                     	movl	0x10(%eax), %eax
+ 80491ad: 8b 00                        	movl	(%eax), %eax
+ 80491af: 89 4c 24 08                  	movl	%ecx, 0x8(%esp)
+ 80491b3: 89 54 24 04                  	movl	%edx, 0x4(%esp)
+ 80491b7: 89 04 24                     	movl	%eax, (%esp)
+ 80491ba: e8 d9 f5 ff ff               	calll	0x8048798 <bcopy@plt>
+ 80491bf: 8b 45 0c                     	movl	0xc(%ebp), %eax
+ 80491c2: 0f b7 c0                     	movzwl	%ax, %eax
+ 80491c5: 89 04 24                     	movl	%eax, (%esp)
+ 80491c8: e8 ab f6 ff ff               	calll	0x8048878 <htons@plt>
+ 80491cd: 0f b7 c0                     	movzwl	%ax, %eax
+ 80491d0: 66 89 45 ea                  	movw	%ax, -0x16(%ebp)
+ 80491d4: 8d 45 e8                     	leal	-0x18(%ebp), %eax
+ 80491d7: c7 44 24 08 10 00 00 00      	movl	$0x10, 0x8(%esp)
+ 80491df: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 80491e3: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 80491e6: 89 04 24                     	movl	%eax, (%esp)
+ 80491e9: e8 9a f6 ff ff               	calll	0x8048888 <connect@plt>
+ 80491ee: 85 c0                        	testl	%eax, %eax
+ 80491f0: 79 18                        	jns	0x804920a <open_clientfd+0x104>
+ 80491f2: c7 04 24 bf 9c 04 08         	movl	$0x8049cbf, (%esp)      # imm = 0x8049CBF
+ 80491f9: e8 ca f5 ff ff               	calll	0x80487c8 <puts@plt>
+ 80491fe: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049205: e8 3e f6 ff ff               	calll	0x8048848 <exit@plt>
+ 804920a: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 804920d: c9                           	leave
+ 804920e: c3                           	retl
+
+0804920f <initialize_bomb>:
+ 804920f: 55                           	pushl	%ebp
+ 8049210: 89 e5                        	movl	%esp, %ebp
+ 8049212: 83 ec 08                     	subl	$0x8, %esp
+ 8049215: c7 44 24 04 80 8f 04 08      	movl	$0x8048f80, 0x4(%esp)   # imm = 0x8048F80
+ 804921d: c7 04 24 02 00 00 00         	movl	$0x2, (%esp)
+ 8049224: e8 4f f5 ff ff               	calll	0x8048778 <signal@plt>
+ 8049229: c9                           	leave
+ 804922a: c3                           	retl
+
+0804922b <blank_line>:
+ 804922b: 55                           	pushl	%ebp
+ 804922c: 89 e5                        	movl	%esp, %ebp
+ 804922e: 83 ec 08                     	subl	$0x8, %esp
+ 8049231: eb 32                        	jmp	0x8049265 <blank_line+0x3a>
+ 8049233: e8 b0 f6 ff ff               	calll	0x80488e8 <__ctype_b_loc@plt>
+ 8049238: 8b 10                        	movl	(%eax), %edx
+ 804923a: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 804923d: 0f b6 00                     	movzbl	(%eax), %eax
+ 8049240: 0f be c0                     	movsbl	%al, %eax
+ 8049243: 01 c0                        	addl	%eax, %eax
+ 8049245: 8d 04 02                     	leal	(%edx,%eax), %eax
+ 8049248: 0f b7 00                     	movzwl	(%eax), %eax
+ 804924b: 25 00 20 00 00               	andl	$0x2000, %eax           # imm = 0x2000
+ 8049250: 85 c0                        	testl	%eax, %eax
+ 8049252: 0f 94 c0                     	sete	%al
+ 8049255: ff 45 08                     	incl	0x8(%ebp)
+ 8049258: 84 c0                        	testb	%al, %al
+ 804925a: 74 09                        	je	0x8049265 <blank_line+0x3a>
+ 804925c: c7 45 fc 00 00 00 00         	movl	$0x0, -0x4(%ebp)
+ 8049263: eb 11                        	jmp	0x8049276 <blank_line+0x4b>
+ 8049265: 8b 45 08                     	movl	0x8(%ebp), %eax
+ 8049268: 0f b6 00                     	movzbl	(%eax), %eax
+ 804926b: 84 c0                        	testb	%al, %al
+ 804926d: 75 c4                        	jne	0x8049233 <blank_line+0x8>
+ 804926f: c7 45 fc 01 00 00 00         	movl	$0x1, -0x4(%ebp)
+ 8049276: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8049279: c9                           	leave
+ 804927a: c3                           	retl
+
+0804927b <skip>:
+ 804927b: 55                           	pushl	%ebp
+ 804927c: 89 e5                        	movl	%esp, %ebp
+ 804927e: 83 ec 28                     	subl	$0x28, %esp
+ 8049281: 8b 0d 50 a8 04 08            	movl	0x804a850, %ecx
+ 8049287: a1 4c a8 04 08               	movl	0x804a84c, %eax
+ 804928c: 89 c2                        	movl	%eax, %edx
+ 804928e: 89 d0                        	movl	%edx, %eax
+ 8049290: c1 e0 02                     	shll	$0x2, %eax
+ 8049293: 01 d0                        	addl	%edx, %eax
+ 8049295: c1 e0 04                     	shll	$0x4, %eax
+ 8049298: 05 60 a8 04 08               	addl	$0x804a860, %eax        # imm = 0x804A860
+ 804929d: 89 4c 24 08                  	movl	%ecx, 0x8(%esp)
+ 80492a1: c7 44 24 04 50 00 00 00      	movl	$0x50, 0x4(%esp)
+ 80492a9: 89 04 24                     	movl	%eax, (%esp)
+ 80492ac: e8 27 f5 ff ff               	calll	0x80487d8 <fgets@plt>
+ 80492b1: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 80492b4: 83 7d fc 00                  	cmpl	$0x0, -0x4(%ebp)
+ 80492b8: 74 0f                        	je	0x80492c9 <skip+0x4e>
+ 80492ba: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 80492bd: 89 04 24                     	movl	%eax, (%esp)
+ 80492c0: e8 66 ff ff ff               	calll	0x804922b <blank_line>
+ 80492c5: 85 c0                        	testl	%eax, %eax
+ 80492c7: 75 b8                        	jne	0x8049281 <skip+0x6>
+ 80492c9: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 80492cc: c9                           	leave
+ 80492cd: c3                           	retl
+
+080492ce <read_line>:
+ 80492ce: 55                           	pushl	%ebp
+ 80492cf: 89 e5                        	movl	%esp, %ebp
+ 80492d1: 57                           	pushl	%edi
+ 80492d2: 83 ec 24                     	subl	$0x24, %esp
+ 80492d5: e8 a1 ff ff ff               	calll	0x804927b <skip>
+ 80492da: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 80492dd: 83 7d f8 00                  	cmpl	$0x0, -0x8(%ebp)
+ 80492e1: 75 67                        	jne	0x804934a <read_line+0x7c>
+ 80492e3: 8b 15 50 a8 04 08            	movl	0x804a850, %edx
+ 80492e9: a1 44 a8 04 08               	movl	0x804a844, %eax
+ 80492ee: 39 c2                        	cmpl	%eax, %edx
+ 80492f0: 75 13                        	jne	0x8049305 <read_line+0x37>
+ 80492f2: c7 04 24 cd 9c 04 08         	movl	$0x8049ccd, (%esp)      # imm = 0x8049CCD
+ 80492f9: e8 ca f4 ff ff               	calll	0x80487c8 <puts@plt>
+ 80492fe: e8 57 03 00 00               	calll	0x804965a <explode_bomb>
+ 8049303: eb 45                        	jmp	0x804934a <read_line+0x7c>
+ 8049305: c7 04 24 eb 9c 04 08         	movl	$0x8049ceb, (%esp)      # imm = 0x8049CEB
+ 804930c: e8 57 f4 ff ff               	calll	0x8048768 <getenv@plt>
+ 8049311: 85 c0                        	testl	%eax, %eax
+ 8049313: 74 0c                        	je	0x8049321 <read_line+0x53>
+ 8049315: c7 04 24 00 00 00 00         	movl	$0x0, (%esp)
+ 804931c: e8 27 f5 ff ff               	calll	0x8048848 <exit@plt>
+ 8049321: a1 44 a8 04 08               	movl	0x804a844, %eax
+ 8049326: a3 50 a8 04 08               	movl	%eax, 0x804a850
+ 804932b: e8 4b ff ff ff               	calll	0x804927b <skip>
+ 8049330: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 8049333: 83 7d f8 00                  	cmpl	$0x0, -0x8(%ebp)
+ 8049337: 75 11                        	jne	0x804934a <read_line+0x7c>
+ 8049339: c7 04 24 cd 9c 04 08         	movl	$0x8049ccd, (%esp)      # imm = 0x8049CCD
+ 8049340: e8 83 f4 ff ff               	calll	0x80487c8 <puts@plt>
+ 8049345: e8 10 03 00 00               	calll	0x804965a <explode_bomb>
+ 804934a: a1 4c a8 04 08               	movl	0x804a84c, %eax
+ 804934f: 89 c2                        	movl	%eax, %edx
+ 8049351: 89 d0                        	movl	%edx, %eax
+ 8049353: c1 e0 02                     	shll	$0x2, %eax
+ 8049356: 01 d0                        	addl	%edx, %eax
+ 8049358: c1 e0 04                     	shll	$0x4, %eax
+ 804935b: 05 60 a8 04 08               	addl	$0x804a860, %eax        # imm = 0x804A860
+ 8049360: b9 ff ff ff ff               	movl	$0xffffffff, %ecx       # imm = 0xFFFFFFFF
+ 8049365: 89 45 e8                     	movl	%eax, -0x18(%ebp)
+ 8049368: b0 00                        	movb	$0x0, %al
+ 804936a: fc                           	cld
+ 804936b: 8b 7d e8                     	movl	-0x18(%ebp), %edi
+ 804936e: f2 ae                        	repne		scasb	%es:(%edi), %al
+ 8049370: 89 c8                        	movl	%ecx, %eax
+ 8049372: f7 d0                        	notl	%eax
+ 8049374: 48                           	decl	%eax
+ 8049375: 89 45 f4                     	movl	%eax, -0xc(%ebp)
+ 8049378: 83 7d f4 4f                  	cmpl	$0x4f, -0xc(%ebp)
+ 804937c: 75 11                        	jne	0x804938f <read_line+0xc1>
+ 804937e: c7 04 24 f6 9c 04 08         	movl	$0x8049cf6, (%esp)      # imm = 0x8049CF6
+ 8049385: e8 3e f4 ff ff               	calll	0x80487c8 <puts@plt>
+ 804938a: e8 cb 02 00 00               	calll	0x804965a <explode_bomb>
+ 804938f: 8b 15 4c a8 04 08            	movl	0x804a84c, %edx
+ 8049395: 8b 4d f4                     	movl	-0xc(%ebp), %ecx
+ 8049398: 49                           	decl	%ecx
+ 8049399: 89 d0                        	movl	%edx, %eax
+ 804939b: c1 e0 02                     	shll	$0x2, %eax
+ 804939e: 01 d0                        	addl	%edx, %eax
+ 80493a0: c1 e0 04                     	shll	$0x4, %eax
+ 80493a3: 01 c8                        	addl	%ecx, %eax
+ 80493a5: 05 60 a8 04 08               	addl	$0x804a860, %eax        # imm = 0x804A860
+ 80493aa: c6 00 00                     	movb	$0x0, (%eax)
+ 80493ad: 8b 0d 4c a8 04 08            	movl	0x804a84c, %ecx
+ 80493b3: 89 ca                        	movl	%ecx, %edx
+ 80493b5: 89 d0                        	movl	%edx, %eax
+ 80493b7: c1 e0 02                     	shll	$0x2, %eax
+ 80493ba: 01 d0                        	addl	%edx, %eax
+ 80493bc: c1 e0 04                     	shll	$0x4, %eax
+ 80493bf: 05 60 a8 04 08               	addl	$0x804a860, %eax        # imm = 0x804A860
+ 80493c4: 89 c2                        	movl	%eax, %edx
+ 80493c6: 8d 41 01                     	leal	0x1(%ecx), %eax
+ 80493c9: a3 4c a8 04 08               	movl	%eax, 0x804a84c
+ 80493ce: 89 d0                        	movl	%edx, %eax
+ 80493d0: 83 c4 24                     	addl	$0x24, %esp
+ 80493d3: 5f                           	popl	%edi
+ 80493d4: 5d                           	popl	%ebp
+ 80493d5: c3                           	retl
+
+080493d6 <send_msg>:
+ 80493d6: 55                           	pushl	%ebp
+ 80493d7: 89 e5                        	movl	%esp, %ebp
+ 80493d9: 81 ec 88 00 00 00            	subl	$0x88, %esp
+ 80493df: c7 04 24 00 00 00 00         	movl	$0x0, (%esp)
+ 80493e6: e8 bd f4 ff ff               	calll	0x80488a8 <dup@plt>
+ 80493eb: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 80493ee: 83 7d fc ff                  	cmpl	$-0x1, -0x4(%ebp)
+ 80493f2: 75 18                        	jne	0x804940c <send_msg+0x36>
+ 80493f4: c7 04 24 11 9d 04 08         	movl	$0x8049d11, (%esp)      # imm = 0x8049D11
+ 80493fb: e8 c8 f3 ff ff               	calll	0x80487c8 <puts@plt>
+ 8049400: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049407: e8 3c f4 ff ff               	calll	0x8048848 <exit@plt>
+ 804940c: c7 04 24 00 00 00 00         	movl	$0x0, (%esp)
+ 8049413: e8 20 f3 ff ff               	calll	0x8048738 <close@plt>
+ 8049418: 83 f8 ff                     	cmpl	$-0x1, %eax
+ 804941b: 75 18                        	jne	0x8049435 <send_msg+0x5f>
+ 804941d: c7 04 24 25 9d 04 08         	movl	$0x8049d25, (%esp)      # imm = 0x8049D25
+ 8049424: e8 9f f3 ff ff               	calll	0x80487c8 <puts@plt>
+ 8049429: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049430: e8 13 f4 ff ff               	calll	0x8048848 <exit@plt>
+ 8049435: e8 1e f3 ff ff               	calll	0x8048758 <tmpfile@plt>
+ 804943a: 89 45 f0                     	movl	%eax, -0x10(%ebp)
+ 804943d: 83 7d f0 00                  	cmpl	$0x0, -0x10(%ebp)
+ 8049441: 75 18                        	jne	0x804945b <send_msg+0x85>
+ 8049443: c7 04 24 38 9d 04 08         	movl	$0x8049d38, (%esp)      # imm = 0x8049D38
+ 804944a: e8 79 f3 ff ff               	calll	0x80487c8 <puts@plt>
+ 804944f: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049456: e8 ed f3 ff ff               	calll	0x8048848 <exit@plt>
+ 804945b: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 804945e: 89 44 24 0c                  	movl	%eax, 0xc(%esp)
+ 8049462: c7 44 24 08 1b 00 00 00      	movl	$0x1b, 0x8(%esp)
+ 804946a: c7 44 24 04 01 00 00 00      	movl	$0x1, 0x4(%esp)
+ 8049472: c7 04 24 4d 9d 04 08         	movl	$0x8049d4d, (%esp)      # imm = 0x8049D4D
+ 8049479: e8 4a f4 ff ff               	calll	0x80488c8 <fwrite@plt>
+ 804947e: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 8049481: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 8049485: c7 04 24 0a 00 00 00         	movl	$0xa, (%esp)
+ 804948c: e8 67 f3 ff ff               	calll	0x80487f8 <fputc@plt>
+ 8049491: c7 04 24 00 00 00 00         	movl	$0x0, (%esp)
+ 8049498: e8 5b f4 ff ff               	calll	0x80488f8 <cuserid@plt>
+ 804949d: 89 45 f8                     	movl	%eax, -0x8(%ebp)
+ 80494a0: 83 7d f8 00                  	cmpl	$0x0, -0x8(%ebp)
+ 80494a4: 75 15                        	jne	0x80494bb <send_msg+0xe5>
+ 80494a6: 8d 45 a0                     	leal	-0x60(%ebp), %eax
+ 80494a9: c7 00 6e 6f 62 6f            	movl	$0x6f626f6e, (%eax)     # imm = 0x6F626F6E
+ 80494af: 66 c7 40 04 64 79            	movw	$0x7964, 0x4(%eax)      # imm = 0x7964
+ 80494b5: c6 40 06 00                  	movb	$0x0, 0x6(%eax)
+ 80494b9: eb 12                        	jmp	0x80494cd <send_msg+0xf7>
+ 80494bb: 8b 45 f8                     	movl	-0x8(%ebp), %eax
+ 80494be: 89 44 24 04                  	movl	%eax, 0x4(%esp)
+ 80494c2: 8d 45 a0                     	leal	-0x60(%ebp), %eax
+ 80494c5: 89 04 24                     	movl	%eax, (%esp)
+ 80494c8: e8 4b f4 ff ff               	calll	0x8048918 <strcpy@plt>
+ 80494cd: a1 4c a8 04 08               	movl	0x804a84c, %eax
+ 80494d2: 89 45 98                     	movl	%eax, -0x68(%ebp)
+ 80494d5: 83 7d 08 00                  	cmpl	$0x0, 0x8(%ebp)
+ 80494d9: 74 09                        	je	0x80494e4 <send_msg+0x10e>
+ 80494db: c7 45 9c 69 9d 04 08         	movl	$0x8049d69, -0x64(%ebp) # imm = 0x8049D69
+ 80494e2: eb 07                        	jmp	0x80494eb <send_msg+0x115>
+ 80494e4: c7 45 9c 71 9d 04 08         	movl	$0x8049d71, -0x64(%ebp) # imm = 0x8049D71
+ 80494eb: a1 a0 a1 04 08               	movl	0x804a1a0, %eax
+ 80494f0: 8b 55 98                     	movl	-0x68(%ebp), %edx
+ 80494f3: 89 54 24 18                  	movl	%edx, 0x18(%esp)
+ 80494f7: 8b 55 9c                     	movl	-0x64(%ebp), %edx
+ 80494fa: 89 54 24 14                  	movl	%edx, 0x14(%esp)
+ 80494fe: 8d 55 a0                     	leal	-0x60(%ebp), %edx
+ 8049501: 89 54 24 10                  	movl	%edx, 0x10(%esp)
+ 8049505: 89 44 24 0c                  	movl	%eax, 0xc(%esp)
+ 8049509: c7 44 24 08 c0 a1 04 08      	movl	$0x804a1c0, 0x8(%esp)   # imm = 0x804A1C0
+ 8049511: c7 44 24 04 7a 9d 04 08      	movl	$0x8049d7a, 0x4(%esp)   # imm = 0x8049D7A
+ 8049519: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 804951c: 89 04 24                     	movl	%eax, (%esp)
+ 804951f: e8 24 f2 ff ff               	calll	0x8048748 <fprintf@plt>
+ 8049524: c7 45 f4 00 00 00 00         	movl	$0x0, -0xc(%ebp)
+ 804952b: eb 4d                        	jmp	0x804957a <send_msg+0x1a4>
+ 804952d: 8b 55 f4                     	movl	-0xc(%ebp), %edx
+ 8049530: 89 d0                        	movl	%edx, %eax
+ 8049532: c1 e0 02                     	shll	$0x2, %eax
+ 8049535: 01 d0                        	addl	%edx, %eax
+ 8049537: c1 e0 04                     	shll	$0x4, %eax
+ 804953a: 05 60 a8 04 08               	addl	$0x804a860, %eax        # imm = 0x804A860
+ 804953f: 8b 55 f4                     	movl	-0xc(%ebp), %edx
+ 8049542: 42                           	incl	%edx
+ 8049543: 8b 0d a0 a1 04 08            	movl	0x804a1a0, %ecx
+ 8049549: 89 44 24 18                  	movl	%eax, 0x18(%esp)
+ 804954d: 89 54 24 14                  	movl	%edx, 0x14(%esp)
+ 8049551: 8d 45 a0                     	leal	-0x60(%ebp), %eax
+ 8049554: 89 44 24 10                  	movl	%eax, 0x10(%esp)
+ 8049558: 89 4c 24 0c                  	movl	%ecx, 0xc(%esp)
+ 804955c: c7 44 24 08 c0 a1 04 08      	movl	$0x804a1c0, 0x8(%esp)   # imm = 0x804A1C0
+ 8049564: c7 44 24 04 96 9d 04 08      	movl	$0x8049d96, 0x4(%esp)   # imm = 0x8049D96
+ 804956c: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 804956f: 89 04 24                     	movl	%eax, (%esp)
+ 8049572: e8 d1 f1 ff ff               	calll	0x8048748 <fprintf@plt>
+ 8049577: ff 45 f4                     	incl	-0xc(%ebp)
+ 804957a: a1 4c a8 04 08               	movl	0x804a84c, %eax
+ 804957f: 39 45 f4                     	cmpl	%eax, -0xc(%ebp)
+ 8049582: 7c a9                        	jl	0x804952d <send_msg+0x157>
+ 8049584: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 8049587: 89 04 24                     	movl	%eax, (%esp)
+ 804958a: e8 19 f2 ff ff               	calll	0x80487a8 <rewind@plt>
+ 804958f: c7 44 24 10 fd 99 04 08      	movl	$0x80499fd, 0x10(%esp)  # imm = 0x80499FD
+ 8049597: c7 44 24 0c b2 9d 04 08      	movl	$0x8049db2, 0xc(%esp)   # imm = 0x8049DB2
+ 804959f: c7 44 24 08 b7 9d 04 08      	movl	$0x8049db7, 0x8(%esp)   # imm = 0x8049DB7
+ 80495a7: c7 44 24 04 ce 9d 04 08      	movl	$0x8049dce, 0x4(%esp)   # imm = 0x8049DCE
+ 80495af: c7 04 24 a0 ae 04 08         	movl	$0x804aea0, (%esp)      # imm = 0x804AEA0
+ 80495b6: e8 fd f2 ff ff               	calll	0x80488b8 <sprintf@plt>
+ 80495bb: c7 04 24 a0 ae 04 08         	movl	$0x804aea0, (%esp)      # imm = 0x804AEA0
+ 80495c2: e8 f1 f1 ff ff               	calll	0x80487b8 <system@plt>
+ 80495c7: 85 c0                        	testl	%eax, %eax
+ 80495c9: 74 18                        	je	0x80495e3 <send_msg+0x20d>
+ 80495cb: c7 04 24 d7 9d 04 08         	movl	$0x8049dd7, (%esp)      # imm = 0x8049DD7
+ 80495d2: e8 f1 f1 ff ff               	calll	0x80487c8 <puts@plt>
+ 80495d7: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 80495de: e8 65 f2 ff ff               	calll	0x8048848 <exit@plt>
+ 80495e3: 8b 45 f0                     	movl	-0x10(%ebp), %eax
+ 80495e6: 89 04 24                     	movl	%eax, (%esp)
+ 80495e9: e8 3a f2 ff ff               	calll	0x8048828 <fclose@plt>
+ 80495ee: 85 c0                        	testl	%eax, %eax
+ 80495f0: 74 18                        	je	0x804960a <send_msg+0x234>
+ 80495f2: c7 04 24 f1 9d 04 08         	movl	$0x8049df1, (%esp)      # imm = 0x8049DF1
+ 80495f9: e8 ca f1 ff ff               	calll	0x80487c8 <puts@plt>
+ 80495fe: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049605: e8 3e f2 ff ff               	calll	0x8048848 <exit@plt>
+ 804960a: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 804960d: 89 04 24                     	movl	%eax, (%esp)
+ 8049610: e8 93 f2 ff ff               	calll	0x80488a8 <dup@plt>
+ 8049615: 85 c0                        	testl	%eax, %eax
+ 8049617: 74 18                        	je	0x8049631 <send_msg+0x25b>
+ 8049619: c7 04 24 0a 9e 04 08         	movl	$0x8049e0a, (%esp)      # imm = 0x8049E0A
+ 8049620: e8 a3 f1 ff ff               	calll	0x80487c8 <puts@plt>
+ 8049625: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 804962c: e8 17 f2 ff ff               	calll	0x8048848 <exit@plt>
+ 8049631: 8b 45 fc                     	movl	-0x4(%ebp), %eax
+ 8049634: 89 04 24                     	movl	%eax, (%esp)
+ 8049637: e8 fc f0 ff ff               	calll	0x8048738 <close@plt>
+ 804963c: 85 c0                        	testl	%eax, %eax
+ 804963e: 74 18                        	je	0x8049658 <send_msg+0x282>
+ 8049640: c7 04 24 25 9e 04 08         	movl	$0x8049e25, (%esp)      # imm = 0x8049E25
+ 8049647: e8 7c f1 ff ff               	calll	0x80487c8 <puts@plt>
+ 804964c: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 8049653: e8 f0 f1 ff ff               	calll	0x8048848 <exit@plt>
+ 8049658: c9                           	leave
+ 8049659: c3                           	retl
+
+0804965a <explode_bomb>:
+ 804965a: 55                           	pushl	%ebp
+ 804965b: 89 e5                        	movl	%esp, %ebp
+ 804965d: 83 ec 08                     	subl	$0x8, %esp
+ 8049660: c7 04 24 3c 9e 04 08         	movl	$0x8049e3c, (%esp)      # imm = 0x8049E3C
+ 8049667: e8 5c f1 ff ff               	calll	0x80487c8 <puts@plt>
+ 804966c: c7 04 24 45 9e 04 08         	movl	$0x8049e45, (%esp)      # imm = 0x8049E45
+ 8049673: e8 50 f1 ff ff               	calll	0x80487c8 <puts@plt>
+ 8049678: c7 04 24 08 00 00 00         	movl	$0x8, (%esp)
+ 804967f: e8 c4 f1 ff ff               	calll	0x8048848 <exit@plt>
+
+08049684 <phase_defused>:
+ 8049684: 55                           	pushl	%ebp
+ 8049685: 89 e5                        	movl	%esp, %ebp
+ 8049687: 83 ec 78                     	subl	$0x78, %esp
+ 804968a: a1 4c a8 04 08               	movl	0x804a84c, %eax
+ 804968f: 83 f8 06                     	cmpl	$0x6, %eax
+ 8049692: 75 6e                        	jne	0x8049702 <phase_defused+0x7e>
+ 8049694: b8 50 a9 04 08               	movl	$0x804a950, %eax        # imm = 0x804A950
+ 8049699: 89 c2                        	movl	%eax, %edx
+ 804969b: 8d 45 ac                     	leal	-0x54(%ebp), %eax
+ 804969e: 89 44 24 0c                  	movl	%eax, 0xc(%esp)
+ 80496a2: 8d 45 a8                     	leal	-0x58(%ebp), %eax
+ 80496a5: 89 44 24 08                  	movl	%eax, 0x8(%esp)
+ 80496a9: c7 44 24 04 5c 9e 04 08      	movl	$0x8049e5c, 0x4(%esp)   # imm = 0x8049E5C
+ 80496b1: 89 14 24                     	movl	%edx, (%esp)
+ 80496b4: e8 af f1 ff ff               	calll	0x8048868 <sscanf@plt>
+ 80496b9: 89 45 fc                     	movl	%eax, -0x4(%ebp)
+ 80496bc: 83 7d fc 02                  	cmpl	$0x2, -0x4(%ebp)
+ 80496c0: 75 34                        	jne	0x80496f6 <phase_defused+0x72>
+ 80496c2: c7 44 24 04 62 9e 04 08      	movl	$0x8049e62, 0x4(%esp)   # imm = 0x8049E62
+ 80496ca: 8d 45 ac                     	leal	-0x54(%ebp), %eax
+ 80496cd: 89 04 24                     	movl	%eax, (%esp)
+ 80496d0: e8 be f9 ff ff               	calll	0x8049093 <strings_not_equal>
+ 80496d5: 85 c0                        	testl	%eax, %eax
+ 80496d7: 75 1d                        	jne	0x80496f6 <phase_defused+0x72>
+ 80496d9: c7 04 24 70 9e 04 08         	movl	$0x8049e70, (%esp)      # imm = 0x8049E70
+ 80496e0: e8 e3 f0 ff ff               	calll	0x80487c8 <puts@plt>
+ 80496e5: c7 04 24 98 9e 04 08         	movl	$0x8049e98, (%esp)      # imm = 0x8049E98
+ 80496ec: e8 d7 f0 ff ff               	calll	0x80487c8 <puts@plt>
+ 80496f1: e8 23 f8 ff ff               	calll	0x8048f19 <secret_phase>
+ 80496f6: c7 04 24 d0 9e 04 08         	movl	$0x8049ed0, (%esp)      # imm = 0x8049ED0
+ 80496fd: e8 c6 f0 ff ff               	calll	0x80487c8 <puts@plt>
+ 8049702: c9                           	leave
+ 8049703: c3                           	retl
+ 8049704: 90                           	nop
+ 8049705: 90                           	nop
+ 8049706: 90                           	nop
+ 8049707: 90                           	nop
+ 8049708: 90                           	nop
+ 8049709: 90                           	nop
+ 804970a: 90                           	nop
+ 804970b: 90                           	nop
+ 804970c: 90                           	nop
+ 804970d: 90                           	nop
+ 804970e: 90                           	nop
+ 804970f: 90                           	nop
+
+08049710 <__libc_csu_fini>:
+ 8049710: 55                           	pushl	%ebp
+ 8049711: 89 e5                        	movl	%esp, %ebp
+ 8049713: 57                           	pushl	%edi
+ 8049714: 56                           	pushl	%esi
+ 8049715: 53                           	pushl	%ebx
+ 8049716: e8 98 00 00 00               	calll	0x80497b3 <__i686.get_pc_thunk.bx>
+ 804971b: 81 c3 c5 09 00 00            	addl	$0x9c5, %ebx            # imm = 0x9C5
+ 8049721: 83 ec 0c                     	subl	$0xc, %esp
+ 8049724: 8d 83 20 ff ff ff            	leal	-0xe0(%ebx), %eax
+ 804972a: 8d bb 20 ff ff ff            	leal	-0xe0(%ebx), %edi
+ 8049730: 29 f8                        	subl	%edi, %eax
+ 8049732: c1 f8 02                     	sarl	$0x2, %eax
+ 8049735: 8d 70 ff                     	leal	-0x1(%eax), %esi
+ 8049738: 83 fe ff                     	cmpl	$-0x1, %esi
+ 804973b: 74 0c                        	je	0x8049749 <__libc_csu_fini+0x39>
+ 804973d: 8d 76 00                     	leal	(%esi), %esi
+ 8049740: ff 14 b7                     	calll	*(%edi,%esi,4)
+ 8049743: 4e                           	decl	%esi
+ 8049744: 83 fe ff                     	cmpl	$-0x1, %esi
+ 8049747: 75 f7                        	jne	0x8049740 <__libc_csu_fini+0x30>
+ 8049749: 8d b4 26 00 00 00 00         	leal	(%esi,%eiz), %esi
+ 8049750: e8 9f 00 00 00               	calll	0x80497f4 <_fini>
+ 8049755: 83 c4 0c                     	addl	$0xc, %esp
+ 8049758: 5b                           	popl	%ebx
+ 8049759: 5e                           	popl	%esi
+ 804975a: 5f                           	popl	%edi
+ 804975b: 5d                           	popl	%ebp
+ 804975c: c3                           	retl
+ 804975d: 8d 76 00                     	leal	(%esi), %esi
+
+08049760 <__libc_csu_init>:
+ 8049760: 55                           	pushl	%ebp
+ 8049761: 89 e5                        	movl	%esp, %ebp
+ 8049763: 57                           	pushl	%edi
+ 8049764: 56                           	pushl	%esi
+ 8049765: 53                           	pushl	%ebx
+ 8049766: e8 48 00 00 00               	calll	0x80497b3 <__i686.get_pc_thunk.bx>
+ 804976b: 81 c3 75 09 00 00            	addl	$0x975, %ebx            # imm = 0x975
+ 8049771: 83 ec 0c                     	subl	$0xc, %esp
+ 8049774: e8 97 ef ff ff               	calll	0x8048710 <_init>
+ 8049779: 8d 83 20 ff ff ff            	leal	-0xe0(%ebx), %eax
+ 804977f: 8d 93 20 ff ff ff            	leal	-0xe0(%ebx), %edx
+ 8049785: 29 d0                        	subl	%edx, %eax
+ 8049787: c1 f8 02                     	sarl	$0x2, %eax
+ 804978a: 89 45 f0                     	movl	%eax, -0x10(%ebp)
+ 804978d: 74 1c                        	je	0x80497ab <__libc_csu_init+0x4b>
+ 804978f: 31 ff                        	xorl	%edi, %edi
+ 8049791: 89 d6                        	movl	%edx, %esi
+ 8049793: 8d b6 00 00 00 00            	leal	(%esi), %esi
+ 8049799: 8d bc 27 00 00 00 00         	leal	(%edi,%eiz), %edi
+ 80497a0: 47                           	incl	%edi
+ 80497a1: ff 16                        	calll	*(%esi)
+ 80497a3: 83 c6 04                     	addl	$0x4, %esi
+ 80497a6: 39 7d f0                     	cmpl	%edi, -0x10(%ebp)
+ 80497a9: 75 f5                        	jne	0x80497a0 <__libc_csu_init+0x40>
+ 80497ab: 83 c4 0c                     	addl	$0xc, %esp
+ 80497ae: 5b                           	popl	%ebx
+ 80497af: 5e                           	popl	%esi
+ 80497b0: 5f                           	popl	%edi
+ 80497b1: 5d                           	popl	%ebp
+ 80497b2: c3                           	retl
+
+080497b3 <__i686.get_pc_thunk.bx>:
+ 80497b3: 8b 1c 24                     	movl	(%esp), %ebx
+ 80497b6: c3                           	retl
+ 80497b7: 90                           	nop
+ 80497b8: 90                           	nop
+ 80497b9: 90                           	nop
+ 80497ba: 90                           	nop
+ 80497bb: 90                           	nop
+ 80497bc: 90                           	nop
+ 80497bd: 90                           	nop
+ 80497be: 90                           	nop
+ 80497bf: 90                           	nop
+
+080497c0 <__do_global_ctors_aux>:
+ 80497c0: 55                           	pushl	%ebp
+ 80497c1: 89 e5                        	movl	%esp, %ebp
+ 80497c3: 53                           	pushl	%ebx
+ 80497c4: bb 00 a0 04 08               	movl	$0x804a000, %ebx        # imm = 0x804A000
+ 80497c9: 83 ec 04                     	subl	$0x4, %esp
+ 80497cc: a1 00 a0 04 08               	movl	0x804a000, %eax
+ 80497d1: 83 f8 ff                     	cmpl	$-0x1, %eax
+ 80497d4: 74 16                        	je	0x80497ec <__do_global_ctors_aux+0x2c>
+ 80497d6: 8d 76 00                     	leal	(%esi), %esi
+ 80497d9: 8d bc 27 00 00 00 00         	leal	(%edi,%eiz), %edi
+ 80497e0: 83 eb 04                     	subl	$0x4, %ebx
+ 80497e3: ff d0                        	calll	*%eax
+ 80497e5: 8b 03                        	movl	(%ebx), %eax
+ 80497e7: 83 f8 ff                     	cmpl	$-0x1, %eax
+ 80497ea: 75 f4                        	jne	0x80497e0 <__do_global_ctors_aux+0x20>
+ 80497ec: 58                           	popl	%eax
+ 80497ed: 5b                           	popl	%ebx
+ 80497ee: 5d                           	popl	%ebp
+ 80497ef: 90                           	nop
+ 80497f0: c3                           	retl
+ 80497f1: 90                           	nop
+ 80497f2: 90                           	nop
+ 80497f3: 90                           	nop
+
+Disassembly of section .fini:
+
+080497f4 <_fini>:
+ 80497f4: 55                           	pushl	%ebp
+ 80497f5: 89 e5                        	movl	%esp, %ebp
+ 80497f7: 53                           	pushl	%ebx
+ 80497f8: 83 ec 04                     	subl	$0x4, %esp
+ 80497fb: e8 00 00 00 00               	calll	0x8049800 <_fini+0xc>
+ 8049800: 5b                           	popl	%ebx
+ 8049801: 81 c3 e0 08 00 00            	addl	$0x8e0, %ebx            # imm = 0x8E0
+ 8049807: e8 74 f1 ff ff               	calll	0x8048980 <__do_global_dtors_aux>
+ 804980c: 59                           	popl	%ecx
+ 804980d: 5b                           	popl	%ebx
+ 804980e: c9                           	leave
+ 804980f: c3                           	retl
